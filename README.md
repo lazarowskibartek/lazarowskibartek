@@ -15,10 +15,10 @@ I build custom Discord bot workflows and server systems that make support, onboa
 
 Python · Discord bot workflows · server configuration · role permissions · automation · debugging · GitHub
 
-## Selected work
+## Project showcases
 
-- [Discord Ticket Bot showcase](https://github.com/lazarowskibartek/portfolio-showcases/blob/main/discord-ticket-bot.md) — support flow concept with scoped channel access.
-- [Discord Server Management showcase](https://github.com/lazarowskibartek/portfolio-showcases/blob/main/discord-server-management.md) — welcome, roles, permissions and server structure.
+- [Discord Ticket Bot service concept](https://github.com/lazarowskibartek/portfolio-showcases/blob/main/discord-ticket-bot.md) — an illustrative support workflow, not a claimed customer deployment.
+- [Discord Server Management showcase](https://github.com/lazarowskibartek/portfolio-showcases/blob/main/discord-server-management.md) — an original mock-up of welcome, roles, permissions and server structure.
 - [SYNQ overview](https://github.com/lazarowskibartek/portfolio-showcases/blob/main/synq.md) — independent software project; proprietary source stays private.
 
 
