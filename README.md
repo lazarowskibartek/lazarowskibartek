@@ -13,7 +13,7 @@ I build custom Discord bot workflows and server systems that make support, onboa
 
 ## Technical skills
 
-Python · Discord bot development · SQLite · Tkinter · Pandas · input validation · debugging · testing · GitHub
+Python · Discord bot workflows · server configuration · role permissions · automation · debugging · GitHub
 
 ## Selected work
 
@@ -22,10 +22,9 @@ Python · Discord bot development · SQLite · Tkinter · Pandas · input valida
 - [SYNQ overview](https://github.com/lazarowskibartek/portfolio-showcases/blob/main/synq.md) — independent software project; proprietary source stays private.
 
 
-## Portfolio &amp; enquiries
+## Portfolio & enquiries
 
 - Portfolio: <https://lazarowskibartek.github.io>
 - Fiverr: <https://www.fiverr.com/barteklaz2008>
 
 I don’t publish customer data, credentials or proprietary source code in these showcases.
-
